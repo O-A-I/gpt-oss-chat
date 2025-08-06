@@ -1,0 +1,8 @@
+uv
+vllm[all]
+openai
+gradio
+dotenv
+safetensors 
+transformers
+accelerate
